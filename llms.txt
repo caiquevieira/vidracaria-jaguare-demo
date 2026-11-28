@@ -1,0 +1,26 @@
+# Vidraçaria Jaguaré
+
+> Vidraçaria em Av. Gen. Mac Arthur, 1766 B - Jaguaré, São Paulo - SP, 05340-100. Box para banheiro, espelhos sob medida, guarda-corpo e corrimão, fechamento de sacada, coberturas de vidro, instalação e manutenção de vidros. Atendimento pelo WhatsApp (11) 96235-4570.
+
+## Dados do negócio
+
+- Endereço: Av. Gen. Mac Arthur, 1766 B - Jaguaré, São Paulo - SP, 05340-100
+- Horário: Segunda a sexta, das 8h às 18h (seg, qua a sex com intervalo das 12h às 13h30); sábado e domingo fechado
+- WhatsApp: (11) 96235-4570 (https://wa.me/5511962354570)
+- Telefone: (11) 2649-0020
+- Instagram: {{INSTAGRAM_URL}}
+
+## Serviços
+
+- Box para banheiro
+- Espelhos sob medida
+- Guarda-corpo e corrimão
+- Fechamento de sacada
+- Coberturas de vidro
+- Instalação de vidros
+- Manutenção de vidros (box, portas e sacadas de vidro temperado)
+
+## Páginas
+
+- [Página inicial](https://{{DOMINIO}}/)
+- [Política de Privacidade](https://{{DOMINIO}}/politica-de-privacidade.html)
